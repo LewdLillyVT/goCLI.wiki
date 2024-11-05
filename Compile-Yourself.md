@@ -14,7 +14,7 @@ Ensure both `go` and `git` are added to your system's PATH.
 
 Start by cloning the goCLI repository:
 ```bash
-git clone https://github.com/YourUsername/goCLI.git
+git clone https://github.com/LewdLillyVT/goCLI.git
 cd goCLI
 
 go mod init goCLI #only use when go.mod was not downloaded
