@@ -5,10 +5,9 @@ This guide explains how to manually install plugins for goCLI without using the 
 ## Adding Plugins Manually
 
 To add plugins manually:
-1. **Download the plugin file** (in `.py`, `.js`, or `.ps1` format).
+1. **Download the plugin file** (in `.py` or `.ps1` format).
 2. **Move the plugin file** to the `LOCALAPPDATA\goCLI\plugins` directory.
 3. **Ensure dependencies are available**:
-   - **JavaScript plugins**: If your plugin requires external modules, place the required modules in `LOCALAPPDATA\goCLI\dependencies`.
    - **Python plugins**: Requires Python 3 installed and added to PATH.
    - **PowerShell plugins**: Ensure PowerShell’s execution policy permits script execution (e.g., `Bypass`).
 
